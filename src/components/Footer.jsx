@@ -13,18 +13,19 @@ export function Footer() {
             <p className="font-display text-3xl font-extrabold uppercase tracking-tight text-[#1C1210] sm:text-4xl">
               {STUDIO_CONFIG.name}
             </p>
-            <p className="mt-1 text-xs font-bold uppercase tracking-[0.18em] text-[#1E4BFF]">
-              {STUDIO_CONFIG.role} · {STUDIO_CONFIG.location}
+            <p className="mt-1 label-caps text-[10px] font-bold text-[#1E4BFF]">
+              Social Media Content Creator &amp; Content Planner for Cafes · {STUDIO_CONFIG.location}
             </p>
           </div>
 
           <div className="flex flex-wrap items-center gap-3">
             {[
-              { label: 'Work', href: '#selected-work' },
-              { label: 'Sunday Brew', href: '#sunday-brew' },
-              { label: 'Little Crumb', href: '#little-crumb' },
-              { label: 'About', href: '#about' },
+              { label: 'Cafe Work', href: '#sunday-brew' },
+              { label: 'Strategy', href: '#cafe-strategy' },
+              { label: 'Bakery', href: '#little-crumb' },
               { label: 'Services', href: '#services' },
+              { label: 'Experience', href: '#experience' },
+              { label: 'About', href: '#about' },
             ].map((l) => (
               <a
                 key={l.href}

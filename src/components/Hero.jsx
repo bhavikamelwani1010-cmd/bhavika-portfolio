@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowRight, Sparkles, Star } from 'lucide-react';
+import { ArrowDownRight, ArrowRight, Coffee, Sparkles } from 'lucide-react';
 import { STUDIO_CONFIG } from '../data/portfolioData';
 
 export function Hero() {
@@ -7,7 +7,7 @@ export function Hero() {
       id="top"
       className="relative flex min-h-screen flex-col justify-between overflow-hidden border-b-2 border-[#1C1210] bg-[#FBF7EE] dot-grid pt-24 md:pt-28"
     >
-      {/* Subtle Color Glow Behind Collage */}
+      {/* Subtle Color Glow */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-[#F4A7C1]/40 blur-3xl"
@@ -19,103 +19,105 @@ export function Hero() {
 
       {/* Main Split Editorial Collage */}
       <div className="relative mx-auto grid w-full max-w-[1400px] flex-1 grid-cols-1 items-center gap-12 px-5 py-10 md:px-10 lg:grid-cols-12 lg:gap-10 lg:py-12">
-        {/* LEFT — Refined Editorial Typography */}
+        {/* LEFT — Cafe-First Positioning */}
         <div className="relative z-10 lg:col-span-6">
-          {/* Compact Identity Sticker Strip */}
+          {/* Niche Sticker Strip */}
           <div className="animate-hero-pop flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 border-2 border-[#1C1210] bg-[#F7E072] px-3 py-1 label-caps text-[10px] font-semibold text-[#1C1210] zine-shadow-sm -rotate-1">
-              <Sparkles className="h-3 w-3 text-[#9E1B32]" />
-              Head of Media Club
+              <Coffee className="h-3 w-3 text-[#9E1B32]" />
+              For Cafes &amp; Bakeries
             </span>
             <span className="inline-flex items-center border-2 border-[#1C1210] bg-[#1E4BFF] px-3 py-1 label-caps text-[10px] font-semibold text-[#FBF7EE] rotate-1">
-              Medi-Caps Univ.
+              Content &amp; Planning
             </span>
             <span className="inline-flex items-center border-2 border-[#1C1210] bg-[#F4A7C1] px-3 py-1 label-caps text-[10px] font-semibold text-[#1C1210] -rotate-1">
-              B.Tech CSE
+              Indore, India
             </span>
           </div>
 
-          {/* Main Headline — Exact 3-Line Editorial Hierarchy */}
+          {/* Primary Cafe-Focused Headline */}
           <h1
-            className="animate-hero-pop hero-headline mt-7 max-w-[640px] uppercase text-[#1C1210]"
+            className="animate-hero-pop mt-7 max-w-[650px] font-display text-[clamp(36px,8.2vw,52px)] font-semibold leading-[1.03] tracking-[-0.03em] text-[#1C1210] md:text-[clamp(44px,5.6vw,64px)] lg:text-[clamp(50px,4.9vw,74px)]"
             style={{ animationDelay: '0.1s', opacity: 0 }}
           >
-            <span className="block whitespace-nowrap">Ideas that</span>
-            <span className="block whitespace-nowrap">refuse to</span>
-            <span className="relative mt-0.5 inline-block whitespace-nowrap font-serif text-[1.08em] font-normal italic uppercase leading-[0.94] tracking-[-0.01em] text-[#9E1B32]">
-              blend in.
+            Your cafe deserves a feed{' '}
+            <span className="relative inline-block font-serif text-[1.12em] font-normal italic leading-[0.98] tracking-[-0.01em] text-[#9E1B32]">
+              as good as its coffee.
               <svg
                 aria-hidden="true"
-                viewBox="0 0 240 16"
-                className="absolute -bottom-1.5 left-0 w-full text-[#1E4BFF]"
+                viewBox="0 0 280 14"
+                className="absolute -bottom-1 left-0 w-full text-[#1E4BFF]"
                 fill="none"
               >
                 <path
-                  d="M3 11C68 3 165 2 237 10"
+                  d="M3 10C82 3 196 2 277 9"
                   stroke="currentColor"
-                  strokeWidth="3.5"
+                  strokeWidth="3"
                   strokeLinecap="round"
                 />
               </svg>
             </span>
           </h1>
 
-          {/* Supporting Tagline — Compact Serif Italic + Clean Sans */}
+          {/* Supporting Text */}
           <p
-            className="animate-hero-pop mt-7 text-[19px] leading-[1.4] text-[#1C1210] sm:text-[22px]"
-            style={{ animationDelay: '0.2s', opacity: 0 }}
+            className="animate-hero-pop mt-6 max-w-[500px] font-sans text-[16px] font-normal leading-[1.72] text-[#1C1210]/82 sm:text-[17.5px]"
+            style={{ animationDelay: '0.22s', opacity: 0 }}
           >
-            <span className="font-serif italic text-[1.12em] text-[#9E1B32]">
-              A little chaos.
-            </span>{' '}
-            <span className="font-sans font-medium text-[#1C1210]">
-              A lot of creative thinking.
-            </span>
+            I create thoughtful social media content, engaging visuals, and content plans
+            that give cafes their own personality online.
           </p>
 
-          {/* Description */}
+          {/* Compact Role Tag */}
           <p
-            className="animate-hero-pop mt-4 max-w-[460px] font-sans text-[15px] font-normal leading-[1.7] text-[#1C1210]/78 sm:text-[16px]"
-            style={{ animationDelay: '0.3s', opacity: 0 }}
+            className="animate-hero-pop mt-4 text-[14px] text-[#1C1210]"
+            style={{ animationDelay: '0.28s', opacity: 0 }}
           >
-            Creative content, visual storytelling &amp; social media ideas for brands with
-            personality.
+            <span className="font-serif text-[1.22em] italic text-[#9E1B32]">
+              {STUDIO_CONFIG.name}
+            </span>{' '}
+            <span className="text-[#1C1210]/60">—</span>{' '}
+            <span className="font-medium text-[#1C1210]/85">
+              Social Media Content Creator &amp; Content Planner
+            </span>
           </p>
 
           {/* CTAs */}
           <div
             className="animate-hero-pop mt-8 flex flex-wrap items-center gap-3.5"
-            style={{ animationDelay: '0.38s', opacity: 0 }}
+            style={{ animationDelay: '0.36s', opacity: 0 }}
           >
             <a
-              href="#selected-work"
+              href="#sunday-brew"
               className="group inline-flex items-center gap-2.5 border-2 border-[#1C1210] bg-[#9E1B32] px-6 py-3.5 label-caps text-[11px] font-bold text-[#FBF7EE] zine-shadow zine-hover"
             >
-              See Real Work
+              Explore Cafe Projects
               <ArrowDownRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
             </a>
             <a
-              href="#sunday-brew"
+              href="#contact"
               className="group inline-flex items-center gap-2.5 border-2 border-[#1C1210] bg-[#FBF7EE] px-6 py-3.5 label-caps text-[11px] font-bold text-[#1C1210] zine-shadow zine-hover hover:bg-[#F7E072]"
             >
-              Concept Campaigns
+              Let&apos;s Work Together
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </a>
           </div>
 
-          {/* Refined Meta Line */}
+          {/* Honest Audience Bar */}
           <div className="mt-9 flex flex-wrap items-center gap-x-4 gap-y-2 border-t-2 border-[#1C1210]/15 pt-4 label-caps text-[10px] font-semibold text-[#1C1210]/65">
-            <span>{STUDIO_CONFIG.name}</span>
+            <span>Coffee Shops</span>
             <span className="text-[#9E1B32]">✦</span>
-            <span>{STUDIO_CONFIG.location}</span>
+            <span>Bakeries</span>
             <span className="text-[#1E4BFF]">✦</span>
-            <span>Real Work + Concept Campaigns</span>
+            <span>Restaurants</span>
+            <span className="text-[#9E1B32]">✦</span>
+            <span>Small Food Brands</span>
           </div>
         </div>
 
-        {/* RIGHT — Bold Graphic Collage (NO Personal Photo) */}
+        {/* RIGHT — 100% Cafe & Food Visual Collage */}
         <div className="relative flex min-h-[420px] items-center justify-center sm:min-h-[510px] lg:col-span-6 lg:min-h-[560px]">
-          {/* Spinning Electric Blue Starburst */}
+          {/* Electric Blue Creativity Starburst */}
           <svg
             aria-hidden="true"
             viewBox="0 0 400 400"
@@ -127,41 +129,41 @@ export function Hero() {
             />
           </svg>
 
-          {/* Secondary Pink Circle Accent */}
+          {/* Pastel Pink Circle */}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute right-6 top-8 h-32 w-32 rounded-full border-2 border-[#1C1210] bg-[#F4A7C1]"
           />
 
-          {/* Collage Card 1: Real Media Club Recruitment Poster */}
+          {/* Collage Card 1: Real Cafe Brunch Spread */}
           <a
-            href="#selected-work"
-            aria-label="Preview real Media Club poster"
+            href="#sunday-brew"
+            aria-label="Preview weekend brunch post"
             className="animate-float-a absolute top-5 left-2 z-20 w-[44%] max-w-[230px] border-2 border-[#1C1210] bg-[#FBF7EE] p-1.5 zine-shadow transition-transform hover:z-40 hover:scale-105 sm:left-6"
           >
             <div className="aspect-[4/5] overflow-hidden border border-[#1C1210]">
               <img
-                src="/assets/mediaclub4.jpg"
-                alt="Media Club recruitment campaign poster"
+                src="/assets/sundaybrew/sb-05-brunch.jpg"
+                alt="Real cafe brunch table with eggs, toast, and iced coffee"
                 className="h-full w-full object-cover"
               />
             </div>
             <div className="mt-1.5 flex items-center justify-between px-1 label-caps text-[8.5px] font-semibold text-[#1C1210]">
-              <span>Real Work</span>
-              <span className="text-[#1E4BFF]">Media Club</span>
+              <span>Brunch Post</span>
+              <span className="text-[#9E1B32]">Cafe Idea</span>
             </div>
           </a>
 
-          {/* Collage Card 2: The Sunday Brew Poster Peek */}
+          {/* Collage Card 2: The Sunday Brew Real Iced Latte */}
           <a
             href="#sunday-brew"
-            aria-label="Preview The Sunday Brew concept campaign"
+            aria-label="Preview The Sunday Brew campaign"
             className="animate-float-b absolute right-2 top-16 z-30 w-[47%] max-w-[248px] border-2 border-[#1C1210] bg-[#F7E072] p-2 zine-shadow-cherry transition-transform hover:z-40 hover:scale-105 sm:right-6"
           >
             <div className="aspect-[3/4] overflow-hidden border-2 border-[#1C1210] bg-[#2E1B14]">
               <img
-                src="/images/sb-iced-caramel.jpg"
-                alt="The Sunday Brew iced caramel latte preview"
+                src="/assets/sundaybrew/u-iced-coffee.jpg"
+                alt="Real iced coffee latte on wooden cafe table"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -183,38 +185,37 @@ export function Hero() {
           >
             <div className="aspect-[4/3] overflow-hidden border border-[#1C1210]">
               <img
-                src="/images/lc-croissants.jpg"
-                alt="Little Crumb butter croissant visual preview"
+                src="/assets/sundaybrew/sb-03-croissant-b.jpg"
+                alt="Flaky croissant and cocoa-dusted cappuccino on marble"
                 className="h-full w-full object-cover"
               />
             </div>
             <div className="mt-1.5 flex items-center justify-between px-1 label-caps text-[8.5px] font-semibold text-[#1C1210]">
-              <span>Little Crumb</span>
-              <span className="text-[#9E1B32]">Bakery</span>
+              <span>Pastry Pairing</span>
+              <span className="text-[#9E1B32]">Feed Idea</span>
             </div>
           </a>
 
-          {/* Subtle Editorial Sticker */}
+          {/* Cafe Concept Sticker */}
           <div className="absolute -bottom-1 right-6 z-40 rotate-4 border-2 border-[#1C1210] bg-[#FBF7EE] px-3.5 py-1.5 zine-shadow-blue sm:right-14">
             <p className="font-hand text-xl font-semibold leading-none text-[#1E4BFF]">
-              Vol. 02 — Editorial Cut
+              10 cafe creatives inside!
             </p>
           </div>
 
           <div className="absolute top-1 right-[26%] z-40 flex h-14 w-14 -rotate-12 flex-col items-center justify-center rounded-full border-2 border-[#1C1210] bg-[#9E1B32] text-center text-[#F7E072] zine-shadow-sm">
-            <Star className="h-3 w-3 fill-current" />
+            <Sparkles className="h-3 w-3" />
             <span className="mt-0.5 label-caps text-[7px] font-bold leading-tight">
-              Ideas
+              Feed
               <br />
-              First
+              Plans
             </span>
           </div>
 
-          {/* Handwritten Pointer Note */}
           <p className="pointer-events-none absolute -left-1 bottom-28 z-40 hidden -rotate-12 font-hand text-xl font-semibold text-[#1C1210] sm:block">
-            real posters
+            scroll-worthy
             <br />
-            + concepts ↘
+            cafe feeds ↘
           </p>
         </div>
       </div>
@@ -224,17 +225,17 @@ export function Hero() {
         <div className="animate-marquee whitespace-nowrap label-caps text-[11px] font-semibold sm:text-xs">
           {[...Array(2)].map((_, idx) => (
             <div key={idx} className="flex items-center gap-8 pr-8">
-              <span>Content Ideation</span>
+              <span>Instagram Content Planning</span>
               <span className="text-[#F7E072]">✦</span>
-              <span>Medi-Caps Media Club</span>
+              <span>Cafe Post Design</span>
               <span className="text-[#F4A7C1]">●</span>
-              <span>Event Creatives</span>
+              <span>Caption Writing</span>
               <span className="text-[#F7E072]">✦</span>
-              <span>Social Media Storytelling</span>
+              <span>Story Design</span>
               <span className="text-[#F4A7C1]">●</span>
-              <span>Cafe &amp; Bakery Concepts</span>
+              <span>Reel Cover Design</span>
               <span className="text-[#F7E072]">✦</span>
-              <span>Editorial Art Direction</span>
+              <span>Monthly Content Calendars</span>
               <span className="text-[#F4A7C1]">●</span>
             </div>
           ))}

@@ -3,11 +3,12 @@ import { Menu, X, ArrowUpRight, Sparkles } from 'lucide-react';
 import { STUDIO_CONFIG } from '../data/portfolioData';
 
 const NAV_LINKS = [
-  { label: 'Selected Work', href: '#selected-work', dot: '#1E4BFF' },
-  { label: 'The Sunday Brew', href: '#sunday-brew', dot: '#9E1B32' },
-  { label: 'Little Crumb', href: '#little-crumb', dot: '#F4A7C1' },
-  { label: 'About', href: '#about', dot: '#F7E072' },
-  { label: 'Services', href: '#services', dot: '#1C1210' },
+  { label: 'Cafe Work', href: '#sunday-brew', dot: '#9E1B32' },
+  { label: 'Strategy', href: '#cafe-strategy', dot: '#1E4BFF' },
+  { label: 'Bakery', href: '#little-crumb', dot: '#F4A7C1' },
+  { label: 'Services', href: '#services', dot: '#F7E072' },
+  { label: 'Experience', href: '#experience', dot: '#1C1210' },
+  { label: 'About', href: '#about', dot: '#9E1B32' },
 ];
 
 export function Navbar() {
@@ -48,7 +49,7 @@ export function Navbar() {
                 Bhavika Melwani
               </span>
               <span className="mt-0.5 label-caps text-[9px] font-semibold text-[#1E4BFF]">
-                Creative Portfolio
+                Social Media for Cafes
               </span>
             </div>
           </a>

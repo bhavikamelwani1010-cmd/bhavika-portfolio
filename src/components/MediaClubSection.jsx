@@ -22,8 +22,8 @@ export function MediaClubSection({ onOpenLightbox }) {
 
   return (
     <section
-      id="selected-work"
-      className="relative overflow-hidden border-b-2 border-[#1C1210] bg-[#1C1210] py-20 text-[#FBF7EE] dot-grid-light md:py-28"
+      id="experience"
+      className="relative overflow-hidden border-b-2 border-[#1C1210] bg-[#1C1210] py-16 text-[#FBF7EE] dot-grid-light md:py-22"
     >
       <div className="mx-auto max-w-[1440px] px-5 md:px-10">
         {/* Bold Section Header */}
@@ -31,31 +31,30 @@ export function MediaClubSection({ onOpenLightbox }) {
           <div className="flex flex-col justify-between gap-6 border-b-2 border-[#FBF7EE]/20 pb-8 lg:flex-row lg:items-end">
             <div>
               <div className="flex flex-wrap items-center gap-3">
-                <span className="inline-flex items-center gap-1.5 border-2 border-[#1C1210] bg-[#F7E072] px-3.5 py-1 text-[10.5px] font-extrabold uppercase tracking-[0.2em] text-[#1C1210] -rotate-1">
+                <span className="inline-flex items-center gap-1.5 border-2 border-[#1C1210] bg-[#F7E072] px-3.5 py-1 label-caps text-[10px] font-bold text-[#1C1210] -rotate-1">
                   <Sparkles className="h-3.5 w-3.5 text-[#9E1B32]" />
-                  Selected Media Club Work
+                  Real Campus Experience
                 </span>
                 <span className="font-hand text-2xl text-[#F4A7C1]">
-                  real campus creatives!
+                  ideation · event content · storytelling
                 </span>
               </div>
 
-              <h2 className="mt-4 font-display text-[clamp(2.2rem,4.6vw,4.1rem)] font-semibold uppercase leading-[0.98] tracking-[-0.025em] text-[#FBF7EE]">
-                REAL WORK.{' '}
+              <h2 className="mt-4 font-display text-[clamp(2rem,4vw,3.4rem)] font-semibold uppercase leading-[1] tracking-[-0.025em] text-[#FBF7EE]">
+                Creative Work &amp;{' '}
                 <span className="font-serif text-[1.12em] font-normal italic lowercase text-[#F7E072]">
-                  medi-caps
-                </span>{' '}
-                <span className="text-[#F4A7C1]">media club.</span>
+                  experience
+                </span>
               </h2>
             </div>
 
             <div className="max-w-md border-l-4 border-[#1E4BFF] bg-[#2B1D1A] p-4 text-sm leading-relaxed text-[#FBF7EE]/85">
-              <p className="font-semibold text-[#F7E072]">Honest Role Note:</p>
+              <p className="font-semibold text-[#F7E072]">Why this matters for your cafe:</p>
               <p className="mt-1">
-                As Head of Media Club, my role focuses on{' '}
-                <strong>content ideation, event coordination, and creative direction</strong>{' '}
-                alongside our student design team. These are exact uploaded club creatives—not
-                replaced or recreated with AI.
+                Real posters from <strong>Medi-Caps University Media Club</strong> showing my
+                experience in <strong>content ideation, event campaigns, and visual
+                storytelling</strong>. Collaborative campus work — not claimed as sole graphic
+                design execution.
               </p>
             </div>
           </div>

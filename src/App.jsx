@@ -1,11 +1,12 @@
 import { useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
-import { MediaClubSection } from './components/MediaClubSection';
 import { SundayBrewSection } from './components/SundayBrewSection';
+import { CafeStrategySection } from './components/CafeStrategySection';
 import { LittleCrumbSection } from './components/LittleCrumbSection';
-import { About } from './components/About';
 import { ServicesSection } from './components/ServicesSection';
+import { MediaClubSection } from './components/MediaClubSection';
+import { About } from './components/About';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { ImageLightbox } from './components/ImageLightbox';
@@ -25,12 +26,14 @@ export default function App() {
       <Navbar />
 
       <main>
+        {/* Cafe-First Hierarchy */}
         <Hero />
-        <MediaClubSection onOpenLightbox={setLightboxItem} />
         <SundayBrewSection onOpenLightbox={setLightboxItem} />
+        <CafeStrategySection />
         <LittleCrumbSection onOpenLightbox={setLightboxItem} />
-        <About />
         <ServicesSection onSelectPackage={handleSelectPackage} />
+        <MediaClubSection onOpenLightbox={setLightboxItem} />
+        <About />
         <ContactSection prefilledPackage={prefilledPackage} />
       </main>
 

@@ -90,22 +90,43 @@ export function ContactSection({ prefilledPackage }) {
           {/* Left Copy */}
           <div className="lg:col-span-5">
             <Reveal>
-              <span className="inline-block border-2 border-[#1C1210] bg-[#F4A7C1] px-3.5 py-1 text-[10.5px] font-extrabold uppercase tracking-[0.2em] text-[#1C1210] -rotate-1">
-                Let&apos;s Collaborate
+              <span className="inline-block border-2 border-[#1C1210] bg-[#F4A7C1] px-3.5 py-1 label-caps text-[10px] font-bold text-[#1C1210] -rotate-1">
+                For Cafe &amp; Food Owners
               </span>
               <h2 className="mt-5 font-display text-[clamp(2.2rem,4.4vw,3.9rem)] font-semibold uppercase leading-[0.98] tracking-[-0.025em] text-[#FBF7EE]">
-                Have a brand?
+                Let&apos;s plan your
                 <br />
                 <span className="font-serif text-[1.15em] font-normal italic lowercase text-[#F7E072]">
-                  let&apos;s make it
+                  cafe&apos;s next
                 </span>
                 <br />
-                <span className="text-[#F4A7C1]">interesting.</span>
+                <span className="text-[#F4A7C1]">Instagram drop.</span>
               </h2>
               <p className="mt-5 max-w-md text-sm leading-[1.8] text-[#FBF7EE]/85">
-                Building a cafe, bakery, boutique, campus project, or local brand? Reach out
-                for content ideation, social posts, stories, or fresh creative energy.
+                Run a coffee shop, bakery, restaurant, or small food business? Send a quick
+                message on WhatsApp or email with your Instagram handle — I&apos;d love to
+                share a few content ideas for your feed.
               </p>
+              {/* Quick Package Pre-fill Chips */}
+              <div className="mt-5 flex flex-wrap gap-2">
+                {['Starter Pack (₹1,499)', 'Growth Pack (₹2,999)', 'Monthly Pack (₹4,999)'].map(
+                  (label) => (
+                    <button
+                      key={label}
+                      type="button"
+                      onClick={() =>
+                        setForm((prev) => ({
+                          ...prev,
+                          details: `Hi Bhavika! I run a cafe/food brand and I'm interested in the ${label}.\n\nMy Instagram / idea: `,
+                        }))
+                      }
+                      className="border border-[#F7E072]/70 bg-[#2B1D1A] px-3 py-1.5 label-caps text-[9px] font-semibold text-[#F7E072] hover:bg-[#F7E072] hover:text-[#1C1210] transition-colors"
+                    >
+                      + {label}
+                    </button>
+                  )
+                )}
+              </div>
             </Reveal>
 
             <Reveal delay={100}>

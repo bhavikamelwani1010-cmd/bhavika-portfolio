@@ -81,10 +81,17 @@ export function About() {
             </Reveal>
 
             <Reveal delay={100}>
-              <p className="mt-6 max-w-2xl text-lg font-medium leading-[1.7] text-[#1C1210] md:text-[21px]">
+              <p className="mt-6 max-w-2xl text-lg font-medium leading-[1.7] text-[#1C1210] md:text-[20px]">
                 &ldquo;I&apos;m Bhavika, a B.Tech CSE student and Head of Media Club at Medi-Caps
-                University. I enjoy brainstorming content ideas, coordinating creative projects,
-                and exploring how visuals and storytelling can make brands more interesting.&rdquo;
+                University who enjoys content ideation, creative storytelling, and social media
+                planning — now helping cafes and small food businesses build warmer, more
+                thoughtful Instagram feeds.&rdquo;
+              </p>
+              <p className="mt-4 max-w-xl border-l-4 border-[#9E1B32] bg-[#F4ECDC] px-4 py-3 text-sm leading-relaxed text-[#1C1210]/85">
+                <strong>Transparency:</strong> I haven&apos;t managed paid cafe clients yet.{' '}
+                <strong>The Sunday Brew</strong> and <strong>Little Crumb</strong> are original{' '}
+                <strong>fictional concept projects</strong> created to show how I think, plan,
+                and art-direct food &amp; coffee content.
               </p>
             </Reveal>
 
